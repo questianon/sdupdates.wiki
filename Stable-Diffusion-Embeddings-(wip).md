@@ -2,7 +2,6 @@
 
 <h1>Characters (wip)</h1>
 
-
 |Name   |Model|Training Info                                                                                                                                                                               |Notes|Download                          |Image                                                                                          |
 |-------|-----|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|----------------------------------|-----------------------------------------------------------------------------------------------|
 |Harada Takehito (disgaea artist)|NAI  |78k steps, 150 images                                                                                                                                                                       |     |https://files.catbox.moe/e2iatm.pt|<img src="https://i.4cdn.org/g/1667029780377656.png" width="200">                              |
@@ -26,6 +25,14 @@
 |Kantoku|NAI  |                                                                                                                                                                                            |                                            |https://files.catbox.moe/j4acm4.pt|                                                                                               |      |
 |Asanagi|NAI  |Asanagi trained on 135 images augmented to 502 for 150296 steps on NAI Anime Full Pruned with 16 vectors per token with init word as voluptuous Dataset: https://litter.catbox.moe/2flguc.7z|                                            |https://files.catbox.moe/xks8j7.pt|                                                                                               |      |
 |Asanagi|     |                                                                                                                                                                                            |Dead Link                                   |https://litter.catbox.moe/g9nbpx.pt|                                                                                               |      |
+
+<h1>Collections</h1>
+
+|Name   |Embeddings|Uploader                                                                                                                                                                                    |Download                                    |Notes                             |
+|-------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|----------------------------------|
+|Korean Collection|[fill this in]|Koreanon Mod                                                                                                                                                                                |https://mega.nz/folder/sSACBAgC#kNiPVzRwnuzs8JClovS1Tw|Constant updates                  |
+|Mogubro's Textual Inversions|          |Mogubro                                                                                                                                                                                     |https://mega.nz/folder/hlZAwara#wgLPMSb4lbo7TKyCI1TGvQ|Constant updates                  |
+
 
 
 </div>
