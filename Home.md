@@ -1,5 +1,5 @@
 <div align="center">
-<h1>Stable Diffusion Embeddings</h1>
+<h1>Stable Diffusion Embeddings (test)</h1>
 
 
 | Name | Training Info | Download | Image |
