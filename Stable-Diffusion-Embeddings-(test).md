@@ -1,5 +1,5 @@
 <div align="center">
-<h1>Stable Diffusion Embeddings (test)</h1>
+<h1>Characters (wip)</h1>
 
 
 | Name | Model | Training Info | Download | Image |
@@ -8,4 +8,9 @@
 | Mutsuki (Blue Archive) | NAI | 10k steps, 150 images | https://files.catbox.moe/6yklfl.pt | <img src="https://desu-usergeneratedcontent.xyz/g/image/1666/92/1666922300795.jpg" width="200"> |
 | Roon (Azur Lane) | NAI | 10k steps, 83 images | https://files.catbox.moe/9b77mp.pt | <img src="https://desu-usergeneratedcontent.xyz/g/image/1666/18/1666187459138.png" width="200"> |
 | test | test | test | test |
+
+<h1>Artists (wip)</h1>
+| Name | Model | Training Info | Download | Image |
+|------|-------|---------------|----------|-------|
+
 </div>
