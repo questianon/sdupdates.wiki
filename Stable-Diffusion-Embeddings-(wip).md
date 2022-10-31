@@ -1,4 +1,4 @@
-This is a testing area for formatting. The sidebar shrinks stuff, so this page has been moved to https://github.com/questianon/sdupdates/blob/main/Embeddings.md
+The sidebar shrinks the images. To see the page at its max width, go to: https://github.com/questianon/sdupdates/blob/main/Embeddings.md
 
 <div align="center">
 
